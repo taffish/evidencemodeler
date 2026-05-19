@@ -9,6 +9,11 @@ This repository packages EVidenceModeler 2.1.0 as a TAFFISH tool app. The
 published command is `taf-evidencemodeler`; the default in-container upstream
 command is `EVidenceModeler`.
 
+Release `2.1.0-r2` is a help-only TAFFISH update. It keeps the upstream
+software, Dockerfile, runtime dependencies, smoke tests, and command behavior
+unchanged from `2.1.0-r1`, and refreshes the terminal
+`taf-evidencemodeler --help` text.
+
 ## Installation
 
 Install from the public TAFFISH Hub index:
@@ -21,7 +26,7 @@ taf install evidencemodeler
 Install the exact release:
 
 ```sh
-taf install evidencemodeler 2.1.0-r1
+taf install evidencemodeler 2.1.0-r2
 ```
 
 For local testing before the app is published to the public index:
@@ -249,9 +254,9 @@ annotation alternatives when appropriate.
 ```text
 name: evidencemodeler
 command: taf-evidencemodeler
-version: 2.1.0-r1
+version: 2.1.0-r2
 kind: tool
-image: ghcr.io/taffish/evidencemodeler:2.1.0-r1
+image: ghcr.io/taffish/evidencemodeler:2.1.0-r2
 ```
 
 ## Citation

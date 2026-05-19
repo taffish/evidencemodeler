@@ -2,7 +2,7 @@
 name = "evidencemodeler"
 kind = "tool"
 version = "2.1.0"
-release = 1
+release = 2
 license = "Apache-2.0"
 main = "src/main.taf"
 
@@ -23,7 +23,7 @@ keywords = ["evidencemodeler", "evm", "gene-annotation", "gene-models", "gff3", 
 description = "EVidenceModeler combines ab initio predictions and protein/transcript evidence into weighted consensus eukaryotic gene structures."
 
 [container]
-image = "ghcr.io/taffish/evidencemodeler:2.1.0-r1"
+image = "ghcr.io/taffish/evidencemodeler:2.1.0-r2"
 dockerfile = "docker/Dockerfile"
 build_platforms = "linux/amd64,linux/arm64"
 
