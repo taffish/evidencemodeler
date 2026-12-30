@@ -8,6 +8,14 @@ EVidenceModeler combines gene predictions with protein and transcript alignments
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+EVidenceModeler 2.1.0 defaults to `EVidenceModeler` for consensus gene models and includes `ParaFly` for parallel execution. The examples below cover job management and file conversion.
+
+- `partition_EVM_inputs.pl`, `write_EVM_commands.pl` and `recombine_EVM_partial_outputs.pl` manage partitioned jobs.
+- `convert_EVM_outputs_to_GFF3.pl`, `gff3_file_to_proteins.pl` and `gene_gff3_to_bed.pl` export annotations and sequences.
+- `augustus_GFF3_to_EVM_GFF3.pl` and `miniprot_GFF_2_EVM_GFF3.py` convert outputs from AUGUSTUS and miniprot. The source programs are separate.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
