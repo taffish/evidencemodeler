@@ -2,9 +2,14 @@
 
 EVidenceModeler combines gene predictions with protein and transcript alignments to produce consensus gene models for eukaryotes.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+EVidenceModeler is developed by the [EVidenceModeler project](https://github.com/EVidenceModeler/EVidenceModeler). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `evidencemodeler` · `2.1.0-r2` · [Upstream](https://github.com/EVidenceModeler/EVidenceModeler) · [TAFFISH Hub](https://taffish.github.io/en/apps/evidencemodeler/2.1.0-r2/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `evidencemodeler` · `2.1.0-r2`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/evidencemodeler/2.1.0-r2/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/evidencemodeler) and [GHCR](https://github.com/taffish/evidencemodeler/pkgs/container/evidencemodeler).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
