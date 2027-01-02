@@ -8,7 +8,7 @@ EVidenceModeler is developed by the [EVidenceModeler project](https://github.com
 
 **TAFFISH Tool** · `evidencemodeler` · `2.1.0-r2`
 
-📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/evidencemodeler/2.1.0-r2/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/evidencemodeler/2.1.0-r2/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/evidencemodeler) and [GHCR](https://github.com/taffish/evidencemodeler/pkgs/container/evidencemodeler).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
